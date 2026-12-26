@@ -73,7 +73,7 @@ tableaux de bord Looker Studio.
 ## Formation
 
 - Epitech, Programme Grande École, 3e année · GPA 3.44 · titre RNCP niveau 7 « Expert en Technologies de l'Information »
-- Formations Anthropic : Claude 101, Claude Code 101 et Introduction to Claude Cowork terminées ; Build an MCP server et AI Fluency en cours
+- Formations Anthropic : Build an MCP server, Claude Code 101, Claude 101 et Introduction to Claude Cowork terminées ; AI Fluency en cours
 - Certification LPIC-1 (administration Linux), en préparation
 
 En dehors de l'informatique : escalade, histoire du XXe siècle, documentaires et voyages.
